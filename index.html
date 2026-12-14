@@ -8,6 +8,9 @@
 <meta property="og:title" content="투자성향 테스트 by 김고래 · 무료 24문항">
 <meta property="og:description" content="공부는 많이 하는데, 왜 내 전략을 못 만들까. 타고난 투자 성향을 먼저 알아야 꾸준히 실천할 전략이 나옵니다. 24문항 3분.">
 <meta property="og:image" content="https://gimgorae.github.io/og.png">
+<link rel="alternate" hreflang="ko" href="https://gimgorae.github.io/">
+<link rel="alternate" hreflang="en" href="https://gimgorae.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://gimgorae.github.io/en/">
 <meta name="twitter:card" content="summary_large_image">
 <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.2/kakao.min.js" crossorigin="anonymous"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -236,12 +239,15 @@ footer{border-top:1px solid var(--line);padding:2rem 0 3rem;font-size:.8rem;font
 .why .sig{font-size:.85rem;color:var(--faint);margin-top:1.25rem;text-align:right}
 .whylink{display:inline-block;margin-top:.75rem;font-size:.85rem;color:var(--faint);text-decoration:underline;text-underline-offset:3px}
 .hide{display:none}
+.hdr-r{display:flex;align-items:center;gap:.9rem}
+.lang{font-size:.8rem;font-weight:500;color:var(--faint);border:1px solid var(--line);border-radius:1rem;padding:.15rem .6rem}
+.lang:hover{color:var(--ink);border-color:var(--ink)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 
-<header class="hdr"><div class="wrap"><div class="logo">투자성향 테스트<em>by 김고래</em></div><div class="count" id="count">24문항 · 약 3분</div></div></header>
+<header class="hdr"><div class="wrap"><div class="logo">투자성향 테스트<em>by 김고래</em></div><div class="hdr-r"><span class="count" id="count">24문항 · 약 3분</span><a class="lang" href="/en/" hreflang="en" lang="en">EN</a></div></div></header>
 <div class="bar"><i id="bar"></i></div>
 
 <div id="repview"><div class="repbar"><div class="wrap"><b id="reptitle"></b><button class="ghost" onclick="hideReport()">← 결과로 돌아가기</button></div></div><div class="rep" id="repbody"></div></div>
